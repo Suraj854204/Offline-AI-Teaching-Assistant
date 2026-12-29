@@ -1,0 +1,6 @@
+llama/
+models/
+*.gguf
+docs.jsonl
+.env
+.env.*
